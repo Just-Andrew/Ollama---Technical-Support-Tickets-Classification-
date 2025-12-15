@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "text": "Курьер опоздал на час, но пицца была горячая.",
+        "category": "support",
+        "sentiment": "neutral"
+    },
+    {
+        "id": 2,
+        "text": "Ужасное приложение, постоянно вылетает при оплате!",
+        "category": "bug",
+        "sentiment": "negative"
+    },
+    {
+        "id": 3,
+        "text": "Спасибо, все вкусно.",
+        "category": "sales",
+        "sentiment": "positive"
+    },
+    {
+        "id": 4,
+        "text": "Ценник конский, а порции стали меньше. Больше не закажу.",
+        "category": "sales",
+        "sentiment": "negative"
+    },
+    {
+        "id": 5,
+        "text": "Подскажите, есть ли у вас доставка в район Химки?",
+        "category": "support",
+        "sentiment": "neutral"
+    },
+    {
+        "id": 6,
+        "text": "Заказывал без лука, а привезли с луком. Есть невозможно!",
+        "category": "support",
+        "sentiment": "negative"
+    },
+    {
+        "id": 7,
+        "text": "Лучшие роллы в городе, всегда свежие. Респект повару.",
+        "category": "sales",
+        "sentiment": "positive"
+    },
+    {
+        "id": 8,
+        "text": "Не приходит смс с кодом подтверждения, не могу войти в аккаунт.",
+        "category": "support",
+        "sentiment": "negative"
+    },
+    {
+        "id": 9,
+        "text": "Ну спасибо, что хоть салфетки положили (нет).",
+        "category": "support",
+        "sentiment": "neutral"
+    },
+    {
+        "id": 10,
+        "text": "Верните деньги! Жду заказ уже 3 часа, никто не берет трубку.",
+        "category": "support",
+        "sentiment": "negative"
+    }
+]
